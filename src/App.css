@@ -1,0 +1,4 @@
+/* Reset - no constraints on root */
+html {
+  scroll-behavior: smooth;
+}

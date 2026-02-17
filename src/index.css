@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 4%;
+    --foreground: 0 0% 95%;
+
+    --card: 0 0% 7%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 0 0% 7%;
+    --popover-foreground: 0 0% 95%;
+
+    --primary: 347 77% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 217 91% 60%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 0 0% 12%;
+    --muted-foreground: 0 0% 55%;
+
+    --accent: 347 77% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 15%;
+    --input: 0 0% 15%;
+    --ring: 347 77% 50%;
+
+    --radius: 0.5rem;
+
+    --racing-red: 347 77% 50%;
+    --racing-blue: 217 91% 60%;
+    --racing-glow: 347 77% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Rajdhani', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Orbitron', sans-serif;
+  }
+}
+
+@layer utilities {
+  .text-glow-red {
+    text-shadow: 0 0 20px hsl(347 77% 50% / 0.6), 0 0 40px hsl(347 77% 50% / 0.3);
+  }
+
+  .text-glow-blue {
+    text-shadow: 0 0 20px hsl(217 91% 60% / 0.6), 0 0 40px hsl(217 91% 60% / 0.3);
+  }
+
+  .btn-glow {
+    box-shadow: 0 0 20px hsl(347 77% 50% / 0.4), 0 0 40px hsl(347 77% 50% / 0.2);
+    transition: box-shadow 0.3s ease;
+  }
+
+  .btn-glow:hover {
+    box-shadow: 0 0 30px hsl(347 77% 50% / 0.6), 0 0 60px hsl(347 77% 50% / 0.3);
+  }
+
+  .asphalt-texture {
+    background-image: 
+      radial-gradient(ellipse at 20% 50%, hsl(347 77% 50% / 0.05) 0%, transparent 50%),
+      radial-gradient(ellipse at 80% 50%, hsl(217 91% 60% / 0.05) 0%, transparent 50%),
+      linear-gradient(180deg, hsl(0 0% 4%) 0%, hsl(0 0% 6%) 50%, hsl(0 0% 4%) 100%);
+  }
+
+  .card-glow:hover {
+    box-shadow: 0 0 30px hsl(347 77% 50% / 0.3), 0 0 60px hsl(347 77% 50% / 0.1);
+  }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: hsl(0 0% 4%);
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(0 0% 20%);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(347 77% 50%);
+}
